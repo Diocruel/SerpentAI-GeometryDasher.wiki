@@ -52,32 +52,44 @@ SerpentAI should now work by itself. In order to run a project you will need to 
 # Additional libraries 
 We use additional libraries for key recognition, audio recording and machine learning. Please install everything below so you can start running the project
 
-**Keyboard**
+## keyboard
 Keyboard is a small Python Library for everything that has to do with Keyboard key presses. We use this to create training data for our machine learning project. Install by:
 
 `pip install keyboard`
 
-**TODO: Music libraries**
+## TODO: Music libraries
 
-**TODO: Machine learning libraries**
+## TODO: Machine learning libraries
 
-**Kivy**
+## Kivy
 Kivy is used as a framework to visually display the frames while recording. This is optional but can be handy. Kivy can be installed by anaconda as follows:
 
-Get the latest version of pip and wheel.
+**Get the latest version of pip and wheel.**
 
 `python -m pip install --upgrade pip wheel setuptools`
 
-Install dependencies.
+**Install dependencies.**
 
 `python -m pip install docutils pygments pypiwin32 kivy.deps.sdl2 kivy.deps.glew`
 
 `python -m pip install kivy.deps.gstreamer` (120MB)
 
-Install kivy
+**Install kivy**
 
 `python -m pip install kivy`
 
 You should now able to start up the visual debugger in the serpent environment by typing:
+
 `serpent visual_debugger`
+
+***
+
+# Setting up Geometry Dash and repo
+We are almost done, we just have to setup the game it self and download our repo. First, install the game from the Steam client. Our repository already contains a SerpentAI game plug-in that can interact with the Steam version. After installing run the game so Steam go automatically install any missing dls and prerequisites for the game to run on your system. Then, in order to save space in ram and disk space, and reduce the number of parameters of our network we played/learned the game in the smallest available resolution, so go to the ingame settings by clicking the gear at the bottom on the main menu. Click on graphics and reduce the resolution to `640x480` and force the texture quality to `high`. Click apply to apply the settings. Exit the menu and you can then close the game.
+
+Lastly, download our repo and unpack it in some location. The location is where you will run the SerpentAI commands from so remember to `cd` to it later.
+
+***
+
+After installing everything successfully you are able to run our project! See this page on how to run our project.
 
