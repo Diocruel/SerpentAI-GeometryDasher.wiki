@@ -1,4 +1,4 @@
-This page contains the install instructions for running our project locally on Windows. Since all our group members are Windows users this guide has only been tested by Windows users. These instructions are based on the install instructions for windows by [SerpentAI](https://github.com/SerpentAI/SerpentAI/wiki/Windows-Installation-Guide), however these are incomplete to get our project running and there were missing libraries for SerpentAI itself. Feel free to try to follow those instructions instead, but be sure to check this page to see if you missed anything.
+This page contains the install instructions for running our project locally on Windows. Since all our group members are Windows users, this guide has only been tested by Windows users. These instructions are based on the install instructions for windows by [SerpentAI](https://github.com/SerpentAI/SerpentAI/wiki/Windows-Installation-Guide), however these are incomplete to get our project running and there were missing libraries for SerpentAI itself. Feel free to try to follow the official instructions instead, but be sure to check this page to see if you missed anything.
 
 SerpentAI should also work on Mac and Linux, though you will still need the same prerequisites, so be sure to find those for your platform. You can find detailed instructions at this link for [macOS](https://github.com/SerpentAI/SerpentAI/wiki/Linux-Installation-Guide) and this link for [Linux](https://github.com/SerpentAI/SerpentAI/wiki/Linux-Installation-Guide).
 
@@ -13,9 +13,9 @@ SerpentAI should also work on Mac and Linux, though you will still need the same
 * Geometry Dash on [Steam](https://store.steampowered.com/app/322170/Geometry_Dash/)
 
 # Prerequisites
-There are a number of programs and tools that need to be installed to get started. First and foremost, we will use Anaconda for library and environment management. You can follow the instructions at the [Anaconda website](https://conda.io/docs/user-guide/install/windows.html) for the Windows installation. Be sure to test that you can use the anaconda command window and conda commands work.
+There are a number of programs and tools that need to be installed to get started. First and foremost, we will use Anaconda for library and environment management. You can follow the instructions at the [Anaconda website](https://conda.io/docs/user-guide/install/windows.html) for the Windows installation. Be sure to test that you can use the anaconda command window and that the conda commands work.
 
-Next you will Microsoft visual build tools of version 2015 or above. The easiest way to get these is to install the latest version of Microsoft Visual Studio IDE from [here](https://www.visualstudio.com/), however this does take 11GB of space. Another option is installing the building tools manually from [here](https://www.microsoft.com/en-us/download/details.aspx?id=48159), however this does not always seem to work. Be sure to restart after installation.
+Next, you will Microsoft visual build tools of version 2015 or above. The easiest way to get these is to install the latest version of Microsoft Visual Studio IDE from [here](https://www.visualstudio.com/), however this does take 11GB of space. Another option is installing the building tools manually from [here](https://www.microsoft.com/en-us/download/details.aspx?id=48159), however this does not always seem to work. Be sure to restart after installation.
 
 Then, SerpentAI uses the Redis framework as memory buffer for capturing frames from the game. Redis for Windows is discontinued, but a working version can still be found [here](https://github.com/rgl/redis/downloads). Get the latest 64-bit version. 
 
@@ -45,7 +45,7 @@ Now we found that after all this, SerpentAI is still missing a library. This can
 
 `pip install pypiwin32`
 
-SerpentAI should now work by itself. In order to run a project you will need to install the additional libraries listed in the next section. (Yeah! for Python libraries)
+SerpentAI should now work by itself. In order to run a project you will need to install the additional libraries listed in the next section. (Yeah! for Python libraries) You can remove the SerpentAI folder as our repo contains all the files.
 
 *** 
 
@@ -85,9 +85,9 @@ You should now able to start up the visual debugger in the serpent environment b
 ***
 
 # Setting up Geometry Dash and repo
-We are almost done, we just have to setup the game it self and download our repo. First, install the game from the Steam client. Our repository already contains a SerpentAI game plug-in that can interact with the Steam version. After installing run the game so Steam go automatically install any missing dls and prerequisites for the game to run on your system. Then, in order to save space in ram and disk space, and reduce the number of parameters of our network we played/learned the game in the smallest available resolution, so go to the ingame settings by clicking the gear at the bottom on the main menu. Click on graphics and reduce the resolution to `640x480` and force the texture quality to `high`. Click apply to apply the settings. Exit the menu and you can then close the game.
+We are almost done, we just have to setup the game itself and download our repo. First, install the game from the Steam client. Our repository already contains a SerpentAI game plug-in that can interact with the Steam version. After installing run the game so Steam automatically installs any missing dls and prerequisites for the game to run on your system. Then, in order to save space in ram and disk space, and reduce the number of parameters of our network we played/learned the game in the smallest available resolution with the highest texture quality. So go to the ingame settings by clicking the gear at the bottom on the main menu. Click on graphics and reduce the resolution to `640x480` and force the texture quality to `high`. Click apply to apply the settings. Exit the menu and you can then close the game. In the future, the game will only be run by SerpentAI commands.
 
-Lastly, download our repo and unpack it in some location. The location is where you will run the SerpentAI commands from so remember to `cd` to it later.
+Lastly, download our repo and unpack it in a location of your choice. The location is where you will run the SerpentAI commands from so remember to `cd` to it later in the serpent environment.
 
 ***
 
