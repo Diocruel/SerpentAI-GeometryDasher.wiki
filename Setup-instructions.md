@@ -1,0 +1,1 @@
+This page will contain the set up instructions for running our project locally. 
