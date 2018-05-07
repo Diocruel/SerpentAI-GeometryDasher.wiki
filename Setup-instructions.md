@@ -19,8 +19,65 @@ Next you will Microsoft visual build tools of version 2015 or above. The easiest
 
 Then, SerpentAI uses the Redis framework as memory buffer for capturing frames from the game. Redis for Windows is discontinued, but a working version can still be found [here](https://github.com/rgl/redis/downloads). Get the latest 64-bit version. 
 
-Lastly, be sure to have working version of Geometry Dash. We used the Steam version that is available for just 4 bucks [here](https://store.steampowered.com/app/322170/Geometry_Dash/). You could also try to get another version to work, but the network is trained on the steam version. SerpentAI also direct window capture and browser capture, but you will have to setup the game plugin of the game for that created by SerpentAI. More information can be found [here](https://github.com/SerpentAI/SerpentAI/wiki/The-Serpent.AI-Hello-World).
+Lastly, be sure to have working version of Geometry Dash. We used the Steam version that is available for just 4 bucks [here](https://store.steampowered.com/app/322170/Geometry_Dash/). You could also try to get another version to work, but the network is trained on the Steam version. SerpentAI also direct window capture and browser capture, but you will have to setup the game plugin of the game for that created by SerpentAI. More information can be found [here](https://github.com/SerpentAI/SerpentAI/wiki/The-Serpent.AI-Hello-World).
 
 ***
 
-# SerpentAI
+# SerpentAI installation 
+Installing Serpent AI should be a piece of cake after having installed all prerequisites. Open a new anaconda command prompt with administrator rights and create a new conda python 3.6 environment for our project with:
+
+`conda create --name serpent python=3.6`  ('serpent' can be replaced with another name),
+
+SerpentAI has a setup command. This command will install most of the required libraries for SerpentAI and create a basic folder containing all files needed for a SerpentAI project, however this repo already contains the later. So instead we will run the setup command on a junk folder and later download and unpack this repository. Create and move to the junk folder by:
+
+`mkdir SerpentAI && cd SerpentAI` and activate the environment:
+`activate serpent`
+
+We can now use pip to install SerpentAI for us by
+
+`pip install SerpentAI`
+
+After SerpentAI is installed we will run the SerpentAI setup, this should now work without any errors, if you get any be sure to read them and see if you are missing anything, such as the Visual Studio build tools. The command is simply:
+
+`serpent setup`
+
+Now we found that after all this, SerpentAI is still missing a library. This can be installed manually by pip:
+
+`pip install pypiwin32`
+
+SerpentAI should now work by itself. In order to run a project you will need to install the additional libraries listed in the next section. (Yeah! for Python libraries)
+
+*** 
+
+# Additional libraries 
+We use additional libraries for key recognition, audio recording and machine learning. Please install everything below so you can start running the project
+
+**Keyboard**
+Keyboard is a small Python Library for everything that has to do with Keyboard key presses. We use this to create training data for our machine learning project. Install by:
+
+`pip install keyboard`
+
+**TODO: Music libraries**
+
+**TODO: Machine learning libraries**
+
+**Kivy**
+Kivy is used as a framework to visually display the frames while recording. This is optional but can be handy. Kivy can be installed by anaconda as follows:
+
+Get the latest version of pip and wheel.
+
+`python -m pip install --upgrade pip wheel setuptools`
+
+Install dependencies.
+
+`python -m pip install docutils pygments pypiwin32 kivy.deps.sdl2 kivy.deps.glew`
+
+`python -m pip install kivy.deps.gstreamer` (120MB)
+
+Install kivy
+
+`python -m pip install kivy`
+
+You should now able to start up the visual debugger in the serpent environment by typing:
+`serpent visual_debugger`
+
