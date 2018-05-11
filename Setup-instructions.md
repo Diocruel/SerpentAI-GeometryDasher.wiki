@@ -59,7 +59,43 @@ Keyboard is a small Python Library for everything that has to do with Keyboard k
 
 ## TODO: Music libraries
 
-## TODO: Machine learning libraries
+## Machine learning libraries
+
+In order to train a CNN we need to machine learning libraries, which are easily installed. A choice has to be made if you want to use the CPU or GPU to train the network. If you want to use the GPU start by installing the drivers in the following section.
+
+#### Tensorflow GPU Dependencies (Optional)
+
+You only need to install the following dependencies if:
+
+* Your game agents will leverage deep neural networks like CNNs and RNNs and you want to get top performance from Tensorflow
+
+AND
+
+* You have an NVIDIA GPU that supports CUDA 3.0+ (Generally the GTX 600 series and up)
+
+##### CUDA
+
+1. Make an account on [https://developer.nvidia.com/](https://developer.nvidia.com/) or log in
+2. Visit [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
+3. Select _Windows_, _x68_64_, _10_, _exe (local)_ and download the installer for version 9.0
+4. Run the graphical installer. If you get a warning about drivers, select _Custom Install_ and untick the drivers option.
+5. Add _C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v9.0\bin_ and _C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v9.0\libnvpp_ to your %PATH% environment variable
+
+You can test your CUDA installation by opening an Anaconda Prompt and executing `nvcc --version` and check if it is version 9.0.
+
+##### cuDNN
+
+1. Make an account on [https://developer.nvidia.com/](https://developer.nvidia.com/) or log in
+2. Visit [https://developer.nvidia.com/rdp/cudnn-download](https://developer.nvidia.com/rdp/cudnn-download)
+3. Download _cuDNN v7.x Library for Windows 10_
+4. Extract _bin_, _include_ and _lib_ inside the ZIP archive to the CUDA installation path equivalent (like _C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v9.0_)
+5. Make sure _.DLL_ is included in your %PATHEXT% environment variable
+
+#### Install libraries
+
+In order to install the necessary dependencies you only have to run the following command from which you can select if you want to use the CPU or GPU.
+
+`serpent setup ml`
 
 ## Kivy
 Kivy is used as a framework to visually display the frames while recording. This is optional but can be handy. Kivy can be installed by anaconda as follows:
