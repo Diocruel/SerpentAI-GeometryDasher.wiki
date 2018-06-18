@@ -58,10 +58,10 @@ Keyboard is a small Python Library for everything that has to do with Keyboard k
 `pip install keyboard`
 
 ## Music libraries
-### Download PyAudio recorder for speakers
-Download [PyAudio-0.2.11-cp36-cp36m-win_amd64.whl](https://github.com/intxcc/pyaudio_portaudio/releases/download/1.1/PyAudio-0.2.11-cp36-cp36m-win_amd64.whl)
-### Install 
+Download [PyAudio recorder for speakers](https://github.com/intxcc/pyaudio_portaudio/releases/download/1.1/PyAudio-0.2.11-cp36-cp36m-win_amd64.whl) 
 `pip install PyAudio-0.2.11-cp36-cp36m-win_amd64.whl`
+Processing audio as if it was an array
+`pip install pydub`
 
 ## Machine learning libraries
 
