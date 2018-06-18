@@ -57,7 +57,8 @@ Keyboard is a small Python Library for everything that has to do with Keyboard k
 
 `pip install keyboard`
 
-## TODO: Music libraries
+## Music libraries
+Download and install [PyAudio-0.2.11-cp36-cp36m-win_amd64.whl](https://github.com/intxcc/pyaudio_portaudio/releases/download/1.1/PyAudio-0.2.11-cp36-cp36m-win_amd64.whl)
 
 ## Machine learning libraries
 
